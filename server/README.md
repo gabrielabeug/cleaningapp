@@ -18,8 +18,8 @@ Configuration is via environment variables — see [.env.example](.env.example).
 
 ## How it maps to the frontend
 
-The React app (`CleanProof.jsx`) currently persists to device storage. To go
-multi-user, replace its `store` layer with calls to this API:
+The React app in `client/` calls this API via `client/src/api.js` (in dev,
+Vite proxies `/api` to this server):
 
 | Frontend concept | API |
 |---|---|
